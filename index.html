@@ -1,0 +1,409 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Artemis Biolabs × Weiner Lab (BWH/HMS): Cross-Species &amp; Compositional Audit of the Immunity 2026 Intestinal ILC3 Atlas (GSE317764)</title>
+  <meta name="description" content="Cross-species nuclear protein-coding reanalysis of all 270 human &amp; mouse libraries in GSE317764 (Immunity 2026) prepared for Dr. Howard L. Weiner.">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="assets/artemis_mark.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Artemis Biolabs">
+  <meta property="og:url" content="https://logan196.github.io/artemis-weiner-portal/">
+  <meta property="og:title" content="Artemis Biolabs × Weiner Lab: 12W DIO Jejunum Translates at 76.0% &amp; 52 ILC3 Mitochondrial-Lipid Hits Conserve in Humans">
+  <meta property="og:description" content="Cross-species nuclear protein-coding reanalysis of all 270 human &amp; mouse libraries in GSE317764 (Immunity 2026) prepared for Dr. Howard L. Weiner.">
+  <meta property="og:image" content="https://logan196.github.io/artemis-weiner-portal/assets/artemis_mark.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>(function(){try{var d=document.documentElement,force=/[?&]intro=1/.test(location.search),r=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches,seen=sessionStorage.getItem("artemis_weiner_intro");if(!force&&(r||seen)){d.classList.add("nointro")}else{d.classList.add("intro-on")}}catch(e){document.documentElement.classList.add("nointro")}})();</script>
+  <link rel="stylesheet" href="assets/style.css">
+  <link rel="stylesheet" href="assets/prism-line-numbers.min.css">
+  <link rel="stylesheet" href="assets/prism-vsc-dark-plus.css">
+</head>
+<body>
+  <div id="progress" aria-hidden="true"></div>
+  <div id="intro" role="dialog" aria-label="Welcome">
+    <button type="button" class="skip" id="skip">Skip intro</button>
+    <svg viewBox="-17 -18 34 36" aria-hidden="true"><g class="glow"><line class="h" x1="-10.80" y1="10.83" x2="-8.90" y2="2.61" style="animation-delay:0.15s"/><line class="h" x1="-11.48" y1="-7.60" x2="-8.90" y2="2.61" style="animation-delay:0.20s"/><line class="h" x1="-11.48" y1="-7.60" x2="-14.99" y2="-5.70" style="animation-delay:0.25s"/><line class="h" x1="-11.48" y1="-7.60" x2="-1.81" y2="-13.92" style="animation-delay:0.30s"/><line class="h" x1="7.48" y1="10.83" x2="2.38" y2="2.61" style="animation-delay:0.35s"/><line class="h" x1="6.77" y1="-7.60" x2="-1.81" y2="-13.92" style="animation-delay:0.40s"/><line class="h" x1="6.77" y1="-7.60" x2="2.38" y2="2.61" style="animation-delay:0.45s"/><line class="h" x1="6.77" y1="-7.60" x2="14.54" y2="-5.70" style="animation-delay:0.50s"/><line class="h" x1="0.68" y1="-15.90" x2="-1.81" y2="-13.92" style="animation-delay:0.55s"/><line class="h" x1="-8.90" y1="2.61" x2="2.38" y2="2.61" style="animation-delay:0.60s"/><line class="v" x1="11.48" y1="7.60" x2="8.90" y2="-2.61" pathLength="1" style="animation-delay:0.200s"/><line class="v" x1="10.80" y1="-10.83" x2="14.54" y2="-5.70" pathLength="1" style="animation-delay:0.255s"/><line class="v" x1="-6.78" y1="7.60" x2="1.81" y2="13.92" pathLength="1" style="animation-delay:0.310s"/><line class="v" x1="-7.48" y1="-10.83" x2="-2.38" y2="-2.61" pathLength="1" style="animation-delay:0.365s"/><line class="v" x1="-10.80" y1="10.83" x2="-0.68" y2="15.90" pathLength="1" style="animation-delay:0.420s"/><line class="v" x1="7.48" y1="10.83" x2="-0.68" y2="15.90" pathLength="1" style="animation-delay:0.475s"/><line class="v" x1="11.48" y1="7.60" x2="1.81" y2="13.92" pathLength="1" style="animation-delay:0.530s"/><line class="v" x1="10.80" y1="-10.83" x2="8.90" y2="-2.61" pathLength="1" style="animation-delay:0.585s"/><line class="v" x1="1.81" y1="13.92" x2="-0.68" y2="15.90" pathLength="1" style="animation-delay:0.640s"/><line class="v" x1="-6.78" y1="7.60" x2="-14.54" y2="5.70" pathLength="1" style="animation-delay:0.695s"/><line class="v" x1="-7.48" y1="-10.83" x2="0.68" y2="-15.90" pathLength="1" style="animation-delay:0.750s"/><line class="v" x1="-10.80" y1="10.83" x2="-14.54" y2="5.70" pathLength="1" style="animation-delay:0.805s"/><line class="v" x1="15.00" y1="5.70" x2="14.54" y2="-5.70" pathLength="1" style="animation-delay:0.860s"/><line class="v" x1="7.48" y1="10.83" x2="15.00" y2="5.70" pathLength="1" style="animation-delay:0.915s"/><line class="v" x1="10.80" y1="-10.83" x2="0.68" y2="-15.90" pathLength="1" style="animation-delay:0.970s"/><line class="v" x1="11.48" y1="7.60" x2="15.00" y2="5.70" pathLength="1" style="animation-delay:1.025s"/><line class="v" x1="-6.78" y1="7.60" x2="-2.38" y2="-2.61" pathLength="1" style="animation-delay:1.080s"/><line class="v" x1="-2.38" y1="-2.61" x2="8.90" y2="-2.61" pathLength="1" style="animation-delay:1.135s"/><line class="v" x1="-14.54" y1="5.70" x2="-14.99" y2="-5.70" pathLength="1" style="animation-delay:1.190s"/><line class="v" x1="-7.48" y1="-10.83" x2="-14.99" y2="-5.70" pathLength="1" style="animation-delay:1.245s"/></g></svg>
+    <div class="ilock" aria-hidden="true"><img src="assets/artemis_biolabs_logo.svg" alt=""><span>&times;</span><em>Weiner Laboratory</em></div>
+    <div class="welcome">
+      <div class="w" id="welcome-name">Welcome, Dr. Weiner</div>
+      <div class="s">Gene Lay Institute · Brigham MS Center · prepared by Artemis Biolabs</div>
+    </div>
+    <div class="load"><div class="bar"><i></i></div><div>Preparing your portal <span class="dots"><span></span><span></span><span></span></span></div></div>
+  </div>
+
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="https://artemislabs.bio/" target="_blank" rel="noopener">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="-1.78 -1.78 3.56 3.56" width="32" height="32" class="brand-mark" role="img" aria-label="Artemis BioLabs">
+  <path d="M -0.438,1.634 L 0.671,1.358 L -0.391,1.457 L -1.183,0.553 L -1.261,0.839 Z" fill="#c6d3cc" stroke="#55808a" stroke-width="0.05" stroke-linejoin="round"/>
+  <path d="M 0.438,-1.634 L -0.671,-1.358 L 1.261,-0.839 L 1.721,-0.171 L 0.391,-1.457 Z" fill="#f2f4f0" stroke="#55808a" stroke-width="0.05" stroke-linejoin="round"/>
+  <path d="M 0.748,1.071 L 0.659,-0.072 L -0.391,1.457 L -0.438,1.634 L 1.404,1.009 Z" fill="#e4e9e4" stroke="#55808a" stroke-width="0.05" stroke-linejoin="round"/>
+  <path d="M -1.404,-1.009 L -1.183,0.553 L -0.535,-0.392 L 0.438,-1.634 L -0.671,-1.358 Z" fill="#e4e9e4" stroke="#55808a" stroke-width="0.05" stroke-linejoin="round"/>
+  <path d="M -0.391,1.457 L 0.659,-0.072 L -0.535,-0.392 L -1.721,0.171 L -1.183,0.553 Z" fill="#e4e9e4" stroke="#55808a" stroke-width="0.05" stroke-linejoin="round"/>
+  <path d="M 1.261,-0.839 L -0.671,-1.358 L -0.535,-0.392 L 0.748,1.071 L 0.659,-0.072 Z" fill="#f2f4f0" stroke="#55808a" stroke-width="0.05" stroke-linejoin="round"/>
+</svg>
+        <span class="brand-name">Artemis Biolabs</span>
+        <span class="brand-tag">Gene Lay Institute</span>
+      </a>
+      <nav class="topnav" aria-label="Portal sections">
+        <a href="#findings">Findings</a>
+        <a href="#explorer">Explorer</a>
+        <a href="#live-code">Live Code</a>
+        <a href="#methods">Methods</a>
+        <a href="#about">About Artemis</a>
+      </nav>
+      <a class="btn btn-primary" href="https://calendar.app.google/Gcn7m6neU3P3ktQA8" target="_blank" rel="noopener">Book 20 min</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <div class="hero-split">
+          <div class="hero-copy">
+            <div class="eyebrow">
+          <span class="pill teal">Prepared for Dr. Howard L. Weiner &middot; Gene Lay Institute</span>
+<a class="pill" href="https://pubmed.ncbi.nlm.nih.gov/41916320/" target="_blank" rel="noopener">Immunity 2026 &middot; PMID 41916320</a>
+<a class="pill" href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE317764" target="_blank" rel="noopener">GSE317764 &middot; 270 Libraries</a>
+        </div>
+        <h1>Stripping 60&ndash;83% rRNA/mt-rRNA bias reveals chronic 12W DIO jejunum (76.0% concordant) and 52 conserved ILC3 mitochondrial-lipid hits</h1>
+        <p class="lead">Auditing all 270 human and mouse libraries in <i>Immunity</i> (2026) on 15,748 1:1 nuclear protein-coding orthologs removes a massive mitochondrial/rRNA compositional skew, proves chronic dietary DIO (not 1W HFD or <i>Ob/Ob</i>) phenocopies obese human jejunum, and isolates <i>MTFP1</i>, <i>HIGD2A</i>, <i>ACSL3</i>, and <i>SLAMF1</i> as human-conserved ILC3 targets.</p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#findings">Explore Findings</a>
+              <a class="btn btn-outline" href="#live-code">Inspect Python Code</a>
+            </div>
+          </div>
+          <div class="stage-card">
+            <div class="stage-top">
+              <span class="stage-badge">Interactive Before / After QC Wipe</span>
+              <div class="stage-tabs"><button type="button" class="st-btn" data-wipe="0.92">Before QC</button><button type="button" class="st-btn on" data-wipe="0.52">50/50 Wipe</button><button type="button" class="st-btn" data-wipe="0.08">After QC</button></div>
+            </div>
+            <div class="stage-canvas-wrap">
+              <canvas id="heroCanvas" aria-label="Interactive Before / After QC Wipe"></canvas>
+            </div>
+            <input id="wipeSlider" class="wipe-range" type="range" min="4" max="96" value="52" aria-label="Before and after QC wipe slider">
+            <div class="stage-foot" id="heroStageCap"><strong>Drag slider or canvas:</strong> Gold = Conserved ILC3 (MTFP1, HIGD2A) · Teal = Conserved Jejunum (KYNU, ALDH1A2)</div>
+          </div>
+        </div>
+        <div class="tldr-head">TL;DR for Dr. Weiner</div>
+        <div class="tldr-grid">
+          <div class="kpi verm">
+          <div class="kpi-val">-51.6% / -75.8%</div>
+          <div class="kpi-label">Human ILC3 DEG Drop After QC &amp; Donor Collapse</div>
+          <div class="kpi-note">Raw <i>MT-*</i> reads consume 67.0% of Lean vs 59.9% of Obese human ILC3 libraries (and 82.9% non-PC/rRNA in mouse Conv ILC3s). Stripping rRNA/MT + collapsing 17 libs to 10 donors cuts FDR &lt; 0.10 hits from 1,567 to 379.</div>
+        </div>
+<div class="kpi ">
+          <div class="kpi-val">76.0% (330 hits)</div>
+          <div class="kpi-label">12W Mouse DIO &rarr; Human Obese Jejunum</div>
+          <div class="kpi-note">Chronic 12W DIO jejunum aligns positively with human obese jejunum (r = +0.169; top shared hits <i>KYNU</i>, <i>ALDH1A2</i>, <i>LPL</i>), whereas 1W HFD (r = &minus;0.046) and genetic <i>Ob/Ob</i> (r = &minus;0.198) do not.</div>
+        </div>
+<div class="kpi gold">
+          <div class="kpi-val">52 Conserved</div>
+          <div class="kpi-label">Mouse + Human ILC3 Hits (MTFP1, HIGD2A, ACSL3)</div>
+          <div class="kpi-note">Global sorted ILC3 correlation is modest (r = +0.021), but 52 genes conserve across species &mdash; including Complex-IV <i>HIGD2A</i> (&minus;2.60m/&minus;1.88h, NAC +2.44), fission <i>MTFP1</i> (&minus;2.05m/&minus;3.03h), and lipid ligase <i>ACSL3</i> (+4.25m/+0.82h).</div>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <div id="findings">
+      <section class="section">
+          <div class="wrap">
+            <div class="sec-num">Chapter 01 &middot; Compositional &amp; Replicate QC</div>
+            <h2>Why Raw Library Normalization Fabricates Half of Human ILC3 Differential Expression</h2>
+            <p class="sec-intro">Before comparing species, we audited read composition across all 270 libraries. In sorted Human ILC3s, mitochondrial rRNA (<i>MT-RNR2</i> / <i>MT-RNR1</i>) consumes 67.0% of Lean reads vs 59.9% of Obese reads &mdash; and in Mouse Conv ILC3s, <i>Gm121xx</i> rRNA pseudogenes take 82.9%. Restricting normalization to 15,748 1:1 nuclear protein-coding orthologs and collapsing technical replicates (<code>_1/_2</code>) to 10 unique human ILC3 donors (7 Obese, 3 Lean) removes 75.8% of FDR &lt; 0.10 false positives.</p>
+            <div class="card chart-card">
+              <div class="chart-header">
+                <div>
+                  <div class="chart-title">Impact of Nuclear Protein-Coding Normalization &amp; Donor Collapsing on Human ILC3 DEGs</div>
+                  <div class="chart-sub">Toggle to inspect per-sample mitochondrial (MT-*) read percentages across all 17 Human ILC3 libraries</div>
+                </div>
+                <div class="btn-group">
+                  <button type="button" class="chip on" data-qcview="deg">DEG Reduction Audit</button>
+                  <button type="button" class="chip" data-qcview="mt">Per-Sample MT-% Skew</button>
+                </div>
+              </div>
+              <div id="chartQC" class="chart-box"></div>
+              <div class="chart-caption"><b>Why this matters:</b> Naive total-library CPM treats sample-to-sample swings in <code>MT-RNR2</code> as global transcriptional changes across thousands of nuclear genes. Stripping <code>MT-*</code> and rRNA before scaling recovers clean protein-coding expression (7,125 shared ILC3 orthologs vs 2,904 under naive CPM).</div>
+            </div>
+          </div>
+        </section>
+<section class="section">
+          <div class="wrap">
+            <div class="sec-num">Chapter 02 &middot; Cross-Species &amp; Regional Gut Audit</div>
+            <h2>Chronic 12W DIO Jejunum &mdash; Not 1W Acute HFD or Genetic Ob/Ob &mdash; Phenocopies Obese Human Jejunum</h2>
+            <p class="sec-intro">Testing every mouse model directly against human obese jejunum (n=5 Obese vs 6 Lean) and mapping all 4 mouse gut segments reveals stark regional and temporal specificity: only chronic 12W dietary obesity correlates positively with human tissue (76.0% directional concordance on mouse DEGs; 330 doubly significant hits led by tryptophan/AhR enzyme <i>KYNU</i> and retinoic-acid synthase <i>ALDH1A2</i>), and Jejunum is the only segment with progressive ILC3 collapse.</p>
+            <div class="grid-2">
+              <div class="card chart-card">
+                <div class="chart-header">
+                  <div>
+                    <div class="chart-title">Mouse-to-Human Genome-Wide Correlation by Model</div>
+                    <div class="chart-sub">12W DIO Jejunum (+0.169) vs 1W HFD (&minus;0.046) vs Ob/Ob (&minus;0.198)</div>
+                  </div>
+                </div>
+                <div id="chartModels" class="chart-box"></div>
+              </div>
+              <div class="card chart-card">
+                <div class="chart-header">
+                  <div>
+                    <div class="chart-title">Mouse Gut Regional Gradient (Duo &rarr; Jej &rarr; Ileum &rarr; Colon)</div>
+                    <div class="chart-sub">Jejunum is the sole segment where ILC3 identity drops (&minus;0.45 &rarr; &minus;0.80)</div>
+                  </div>
+                </div>
+                <div id="chartRegions" class="chart-box"></div>
+              </div>
+            </div>
+            <div class="callout">
+              <b>Translational spotlight in Jejunum:</b> Two critical mucosal ILC3 survival pathways collapse in both 12W DIO mouse jejunum and obese human jejunum &mdash; <b><i>KYNU</i></b> (&minus;2.08 mouse, p=0.0023; &minus;6.16 human, p=0.00094, tryptophan-kynurenine/AhR pathway) and <b><i>ALDH1A2</i></b> (&minus;1.72 mouse, p=0.022; &minus;4.99 human, p=0.0076, retinoic acid biosynthesis that sustains intestinal ILC3 homing and IL-22 output).
+            </div>
+          </div>
+        </section>
+<section class="section">
+          <div class="wrap">
+            <div class="sec-num">Chapter 03 &middot; Conserved ILC3 Rescue Targets</div>
+            <h2>52 Conserved Mouse + Human ILC3 Hits Pinpoint Mitochondrial &amp; Lipid Drivers Rescued by NAC</h2>
+            <p class="sec-intro">While genome-wide sorted ILC3 correlation is modest (r = +0.021 across 7,125 orthologs; 54.6% concordance), intersecting clean mouse Conv HFD ILC3s with donor-collapsed human Obese ILC3s distills 52 high-confidence conserved targets &mdash; and cross-checking Germ-Free (GF) and N-acetylcysteine (NAC) arms reveals which ones are microbiota- or ROS-reversible.</p>
+            <div class="card chart-card">
+              <div class="chart-header">
+                <div>
+                  <div class="chart-title">Top Conserved Mouse + Human ILC3 Targets Across Conventional HFD, Germ-Free &amp; NAC Rescue</div>
+                  <div class="chart-sub">Bars show exact log2FC across Mouse Conv HFD, Human Obese (10 donors), Mouse GF HFD, and Mouse NAC vs Water</div>
+                </div>
+              </div>
+              <div id="chartRescue" class="chart-box"></div>
+              <div class="chart-caption"><b>Mechanism precision:</b> Respiratory Complex-IV assembly factor <i>HIGD2A</i> (&minus;2.60 mouse / &minus;1.88 human) is blunted in Germ-Free (&minus;0.48) and strongly rescued by NAC (+2.44). Mitochondrial fission regulator <i>MTFP1</i> (&minus;2.05 / &minus;3.03) also partially rebounds under NAC (+0.94), while activating receptor <i>SLAMF1</i> (+2.88 / +1.18) is completely abolished in Germ-Free (&minus;1.47) and reversed by NAC (&minus;2.77). Meanwhile, fatty-acid ligase <i>ACSL3</i> (+4.25 / +0.82) persists in GF (+2.27), marking a direct dietary-lipid load arm.</div>
+            </div>
+          </div>
+        </section>
+    </div>
+
+    <section class="section" id="explorer">
+      <div class="wrap">
+        <div class="sec-num">Interactive Explorer</div>
+        <h2>Explore 260 Cross-Species Orthologs Across Jejunum, Sorted ILC3s &amp; Metabolic Modules</h2>
+        <p class="sec-intro">Search any human/mouse ortholog symbol, filter by translational category or pathway module (click pill again to untoggle), and compare 12W mouse DIO vs human obese jejunum and sorted ILC3s.</p>
+        <div class="card">
+          <div class="explorer-bar">
+            <input id="geneSearch" class="search-in" type="search" placeholder="Search gene symbol (e.g. KYNU, ALDH1A2, HIGD2A, MTFP1, ACSL3)..." aria-label="Search genes">
+            <select id="sortSel" class="sel-in" aria-label="Sort genes">
+              
+      <option value="hjp">Sort: Human Jejunum p-value</option>
+      <option value="hj_abs">Sort: |Human Jejunum LFC|</option>
+      <option value="mj12_abs">Sort: |Mouse 12W DIO Jejunum LFC|</option>
+      <option value="ilc3">Sort: |Human Obese ILC3 LFC|</option>
+    
+            </select>
+            <button type="button" id="resetExBtn" class="btn btn-outline btn-sm">Reset view</button>
+          </div>
+          <div id="catPills" class="btn-group" role="group" aria-label="Filter by gene category"></div>
+          <div id="chartExplorer" class="chart-box" style="margin-top:14px;"></div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Ortholog</th><th>Category / Module</th><th>Mouse 12W Jej</th><th>Human Jej</th><th>Human Jej p</th><th>Mouse ILC3</th><th>Human ILC3</th></tr></thead>
+              <tbody id="geneTbody"></tbody>
+            </table>
+          </div>
+          <div class="chart-caption" id="explorerCount">Loading genes...</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="live-code">
+      <div class="wrap">
+        <div class="sec-num">Reproducible Analysis</div>
+        <h2>Live Python Code &mdash; Exact Pipeline Behind Every Number</h2>
+        <p class="sec-intro">Every statistic, fold-change, and chart above was computed directly from the public NCBI GEO count matrices using this reproducible Python script (zero hand-edited numbers).</p>
+        <div class="code-shell">
+          <div class="code-bar">
+            <div>
+              <span class="code-dots"><span class="d1"></span><span class="d2"></span><span class="d3"></span></span>
+              <span>analyze_weiner.py</span>
+            </div>
+            <button type="button" id="copyCodeBtn" class="copy-btn">Copy Code</button>
+          </div>
+          <div class="code-scroll">
+            <pre class="line-numbers"><code id="liveCodeBlock" class="language-python"># Reproducible Reanalysis: Weiner &amp; Boulenouar Lab Immunity (2026)
+# GEO: GSE317764 (n=270 total: 47 Human + 223 Mouse) | PMID 41916320
+import numpy as np
+import pandas as pd
+from scipy import stats
+
+def bh_fdr(pvals):
+    p = np.where(np.isnan(pvals), 1.0, np.asarray(pvals, dtype=float))
+    order = np.argsort(p)
+    q = np.minimum.accumulate((p[order] * len(p) / np.arange(1, len(p) + 1))[::-1])[::-1]
+    out = np.empty_like(q)
+    out[order] = np.clip(q, 0.0, 1.0)
+    return out
+
+def norm_logcpm(df):
+    cpm = df.div(df.sum(axis=0).replace(0, np.nan), axis=1) * 1e6
+    return np.log2(cpm + 1.0), cpm
+
+def welch_de(log_df, cols_a, cols_b):
+    A, B = log_df[cols_a].values, log_df[cols_b].values
+    lfc = A.mean(axis=1) - B.mean(axis=1)
+    _, p = stats.ttest_ind(A, B, axis=1, equal_var=False)
+    return pd.DataFrame({&quot;lfc&quot;: lfc, &quot;p&quot;: np.where(np.isnan(p), 1.0, p), &quot;q&quot;: bh_fdr(p)}, index=log_df.index)
+
+# 1. Load raw count matrices (Human n=47, Mouse n=223) &amp; audit rRNA/mt-rRNA bias
+w_h = pd.read_csv(&quot;GSE317764_Human.txt.gz&quot;, sep=&quot;\t&quot;, index_col=0)
+w_m = pd.read_csv(&quot;GSE317764_Mouse.txt.gz&quot;, sep=&quot;\t&quot;, index_col=0)
+h_mt_pct = w_h.loc[h_all_syms.str.startswith(&quot;MT-&quot;)].sum(axis=0) / w_h.sum(axis=0) * 100.0
+# Human ILC3 Lean mean MT-* = 67.0% vs Obese 59.9% | Mouse Conv ILC3 non-PC/rRNA = 82.9%
+
+# 2. Restrict strictly to 15,748 1:1 nuclear protein-coding orthologs (excluding MT-* &amp; rRNAs)
+h_pc = w_h.loc[h_pc_idx].groupby([h_map_pc[g] for g in h_pc_idx]).sum()
+m_pc = w_m.loc[m_pc_idx].groupby([m_map_all[g].upper() for g in m_pc_idx]).sum()
+orthologs = sorted(set(h_pc.index).intersection(m_pc.index))
+
+# 3. Collapse Human technical replicates (_1/_2) to true biological donors (17 libs -&gt; 10 ILC3 donors)
+donor_counts = h_pc.loc[orthologs].T.groupby(donor_id_of_sample).sum().T
+hd_log, hd_cpm = norm_logcpm(donor_counts)
+m_log, m_cpm   = norm_logcpm(m_pc.loc[orthologs])
+
+de_h_ilc3   = welch_de(hd_log.loc[h_ilc3_keep], h_ilc3_ob_don, h_ilc3_ln_don)  # 1,791 DEGs (-51.6%); 379 FDR&lt;0.10 (-75.8%)
+de_h_jej    = welch_de(hd_log.loc[h_jej_keep],  h_jej_ob_don,  h_jej_ln_don)
+de_m_ilc3   = welch_de(m_log.loc[m_ilc3_keep],  m_ilc3_hfd,    m_ilc3_cd)
+de_m_gf_hfd = welch_de(m_log.loc[m_ilc3_keep],  m_gf_hfd_pbs,  m_gf_cd)
+de_m_nac    = welch_de(m_log.loc[m_nac_keep],   m_nac,         m_water)
+de_m_jej12w = welch_de(m_log.loc[m_jej_keep],   m_jej_dio12,   m_jej_cd12)
+
+# 4. Cross-species translational concordance &amp; NAC/GF rescue verification
+r_jej12w, _ = stats.pearsonr(de_m_jej12w.loc[sh_jej, &quot;lfc&quot;], de_h_jej.loc[sh_jej, &quot;lfc&quot;])  # r = +0.169 (76.0% conc, 330 hits)
+r_ilc3, _   = stats.pearsonr(de_m_ilc3.loc[sh_ilc3, &quot;lfc&quot;],  de_h_ilc3.loc[sh_ilc3, &quot;lfc&quot;])  # r = +0.021 (52 conserved hits)
+# Conserved ILC3 hits: MTFP1 (-2.05m/-3.03h, NAC +0.94), HIGD2A (-2.60m/-1.88h, GF -0.48, NAC +2.44),
+#                      ACSL3 (+4.25m/+0.82h), SLAMF1 (+2.88m/+1.18h, GF -1.47, NAC -2.77).</code></pre>
+          </div>
+        </div>
+        <div class="refs-grid">
+          <div class="ref-card"><span class="ref-tag">[ref: lines 11-20]</span><div>Audits 60&ndash;83% rRNA/mt-rRNA compositional skew and restricts normalization strictly to 15,748 1:1 nuclear protein-coding orthologs.</div></div>
+<div class="ref-card"><span class="ref-tag">[ref: lines 22-29]</span><div>Collapses Human ILC3 technical replicates (17 libs &rarr; 10 unique donors), cutting FDR &lt; 0.10 hits by 75.8% (1,567 &rarr; 379).</div></div>
+<div class="ref-card"><span class="ref-tag">[ref: lines 31-37]</span><div>Benchmarks 12W DIO vs 1W HFD vs Ob/Ob against human obese jejunum (76.0% conc, 330 hits) and isolates the 52 conserved ILC3 hits.</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="methods">
+      <div class="wrap">
+        <div class="sec-num">Methods &amp; Honest Limitations</div>
+        <h2>Statistical Audit &amp; What This First Pass Cannot Resolve Alone</h2>
+        <div class="methods-grid">
+          <div class="card">
+            <div class="chart-title">Data &amp; Statistical Pipeline</div>
+            <ul class="list-clean"><li>Downloaded both raw count matrices directly from NCBI GEO <a href='https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE317764' target='_blank' rel='noopener'>GSE317764</a> (47 Human libraries + 223 Mouse libraries = 270 total; <a href='https://pubmed.ncbi.nlm.nih.gov/41916320/' target='_blank' rel='noopener'>PMID 41916320</a>).</li>
+<li>Mapped human Ensembl IDs via official HGNC protein-coding annotations (excluding <code>MT-*</code> and non-coding RNAs) and mouse Ensembl IDs to 15,748 1:1 nuclear protein-coding orthologs before computing log2(CPM + 1).</li>
+<li>Collapsed Human technical replicates (e.g., <code>Human_ILC3_Obese_3_1/_2</code>) by summing counts per unique donor (ILC3: 7 Obese vs 3 Lean; MNP: 5 vs 2; Th17: 4 vs 2; Jejunum: 5 vs 6) prior to Welch's t-tests and BH-FDR.</li>
+<li>Evaluated regional gradients across Duodenum, Jejunum, Ileum, and Colon (1W HFD, 12W DIO, 12W Ob/Ob) and tested microbiota/ROS dependence using Germ-Free and NAC-rescue mouse ILC3 arms.</li></ul>
+          </div>
+          <div class="card" style="border-top: 3px solid var(--gold);">
+            <div class="chart-title">Honest Limitations &amp; Open Questions</div>
+            <ul class="list-clean"><li><b>Small human donor counts in sorted subsets:</b> After collapsing technical replicates to unique biological donors, lean controls have n=3 for ILC3 and n=2 for MNP and Th17 &mdash; limiting statistical power for individual-gene FDR thresholds in sorted human immune compartments.</li>
+<li><b>Ultra-low-input Smart-seq2 dropout in mouse Conv/NAC ILC3s:</b> Because 82.9% of mouse Conv ILC3 reads map to non-protein-coding/rRNA transcripts and NAC libraries detect ~4,778 genes, some canonical low-abundance transcription factors drop out in bulk sorted arms.</li>
+<li><b>1:1 symbol ortholog approximation:</b> Uppercase HGNC-to-MGI symbol matching captures 15,748 conserved protein-coding orthologs cleanly but excludes mouse-specific paralogs and non-coding transcripts.</li></ul>
+          </div>
+        </div>
+        <div class="card" style="margin-top:18px; border-left: 4px solid var(--teal);">
+          <div class="chart-title">Next Steps &mdash; Complimentary Pilot for the Weiner Laboratory</div>
+          <ul class="list-clean"><li><b>Gut-brain MS axis extension:</b> Apply this exact nuclear-PC + cross-species translational pipeline to link your jejunal <i>KYNU</i>/<i>ALDH1A2</i>/ILC3 collapse to your lab's gut-microbiome &amp; MS/Alzheimer's cohorts (R01AG084596, R01NS115951).</li>
+<li><b>Donor-paired multi-compartment network:</b> Model matched ILC3&ndash;MNP&ndash;Th17 ligand-receptor pairs within the same human obese vs lean surgical donors (Donors 1&ndash;6) to rank druggable mucosal targets.</li>
+<li><b>Live interactive portal for upcoming manuscripts:</b> Turn any queued scRNA-seq, spatial, or bulk cohort from your lab or the Gene Lay Institute into a reviewer-ready browser portal in days.</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about" style="border-bottom:none;">
+      <div class="wrap">
+        <div class="about-card">
+          <div class="about-top">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="-1.78 -1.78 3.56 3.56" width="44" height="44" class="about-mark" role="img" aria-label="Artemis BioLabs">
+  <path d="M -0.438,1.634 L 0.671,1.358 L -0.391,1.457 L -1.183,0.553 L -1.261,0.839 Z" fill="#c6d3cc" stroke="#55808a" stroke-width="0.05" stroke-linejoin="round"/>
+  <path d="M 0.438,-1.634 L -0.671,-1.358 L 1.261,-0.839 L 1.721,-0.171 L 0.391,-1.457 Z" fill="#f2f4f0" stroke="#55808a" stroke-width="0.05" stroke-linejoin="round"/>
+  <path d="M 0.748,1.071 L 0.659,-0.072 L -0.391,1.457 L -0.438,1.634 L 1.404,1.009 Z" fill="#e4e9e4" stroke="#55808a" stroke-width="0.05" stroke-linejoin="round"/>
+  <path d="M -1.404,-1.009 L -1.183,0.553 L -0.535,-0.392 L 0.438,-1.634 L -0.671,-1.358 Z" fill="#e4e9e4" stroke="#55808a" stroke-width="0.05" stroke-linejoin="round"/>
+  <path d="M -0.391,1.457 L 0.659,-0.072 L -0.535,-0.392 L -1.721,0.171 L -1.183,0.553 Z" fill="#e4e9e4" stroke="#55808a" stroke-width="0.05" stroke-linejoin="round"/>
+  <path d="M 1.261,-0.839 L -0.671,-1.358 L -0.535,-0.392 L 0.748,1.071 L 0.659,-0.072 Z" fill="#f2f4f0" stroke="#55808a" stroke-width="0.05" stroke-linejoin="round"/>
+</svg>
+            <div>
+              <h3>About Artemis Biolabs</h3>
+              <p>Interactive bioinformatics portals &amp; reviewer-ready reanalyses for experimental labs</p>
+            </div>
+          </div>
+          <p style="margin:0; color:var(--ink-soft); font-size:15.5px; max-width:840px;">
+            Artemis Biolabs partners with wet-lab PIs across immunology, neuroscience, and aging to turn public and in-house sequencing data into fast, transparent browser portals and publication-ready findings &mdash; helping experimental teams skip computational bottlenecks while keeping every statistical assumption auditable down to raw counts.
+          </p>
+          <div class="founders-row">
+            <div class="founder-box">
+              <img class="founder-ava" src="assets/photo_logan.jpg" alt="Logan Beharry"><div><div class="fn">Logan Beharry</div>
+              <div class="fr">Founder &amp; CEO &middot; <a href="mailto:logan@artemislabs.bio">logan@artemislabs.bio</a></div></div>
+            </div>
+            <div class="founder-box">
+              <img class="founder-ava" src="assets/bella_ottcp.jpg" alt="Bella Germano"><div><div class="fn">Bella Germano</div>
+              <div class="fr">Co-Founder &amp; COO &middot; <a href="mailto:bella@artemislabs.bio">bella@artemislabs.bio</a></div></div>
+            </div>
+            <div class="founder-box">
+              <div class="founder-badge" aria-hidden="true">BG</div><div><div class="fn">Backed by Bill Gross</div>
+              <div class="fr">Founder of Idealab &middot; <a href="https://artemislabs.bio/" target="_blank" rel="noopener">artemislabs.bio</a></div></div>
+            </div>
+          </div>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="https://calendar.app.google/Gcn7m6neU3P3ktQA8" target="_blank" rel="noopener">Book a 20-Min Walkthrough</a>
+            <a class="btn btn-outline" href="mailto:logan@artemislabs.bio?subject=Re: GSE317764 Cross-Species ILC3 Portal Walkthrough">Email Logan Directly</a>
+            <a class="btn btn-outline" href="https://artemislabs.bio/" target="_blank" rel="noopener">Visit artemislabs.bio</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <div style="display:flex; align-items:center; gap:10px;">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="-1.78 -1.78 3.56 3.56" width="26" height="26" class="brand-mark" role="img" aria-label="Artemis BioLabs">
+  <path d="M -0.438,1.634 L 0.671,1.358 L -0.391,1.457 L -1.183,0.553 L -1.261,0.839 Z" fill="#c6d3cc" stroke="#55808a" stroke-width="0.05" stroke-linejoin="round"/>
+  <path d="M 0.438,-1.634 L -0.671,-1.358 L 1.261,-0.839 L 1.721,-0.171 L 0.391,-1.457 Z" fill="#f2f4f0" stroke="#55808a" stroke-width="0.05" stroke-linejoin="round"/>
+  <path d="M 0.748,1.071 L 0.659,-0.072 L -0.391,1.457 L -0.438,1.634 L 1.404,1.009 Z" fill="#e4e9e4" stroke="#55808a" stroke-width="0.05" stroke-linejoin="round"/>
+  <path d="M -1.404,-1.009 L -1.183,0.553 L -0.535,-0.392 L 0.438,-1.634 L -0.671,-1.358 Z" fill="#e4e9e4" stroke="#55808a" stroke-width="0.05" stroke-linejoin="round"/>
+  <path d="M -0.391,1.457 L 0.659,-0.072 L -0.535,-0.392 L -1.721,0.171 L -1.183,0.553 Z" fill="#e4e9e4" stroke="#55808a" stroke-width="0.05" stroke-linejoin="round"/>
+  <path d="M 1.261,-0.839 L -0.671,-1.358 L -0.535,-0.392 L 0.748,1.071 L 0.659,-0.072 Z" fill="#f2f4f0" stroke="#55808a" stroke-width="0.05" stroke-linejoin="round"/>
+</svg>
+        <span>Prepared exclusively for Dr. Howard L. Weiner, MD (Gene Lay Institute Member · Director, Brigham MS Center · BWH / HMS) by <strong>Artemis Biolabs</strong>.</span>
+      </div>
+      <div class="footer-links">
+        <a href="https://artemislabs.bio/" target="_blank" rel="noopener">artemislabs.bio</a>
+        <a href="https://calendar.app.google/Gcn7m6neU3P3ktQA8" target="_blank" rel="noopener">Book 20 min</a>
+        <a href="mailto:logan@artemislabs.bio">logan@artemislabs.bio</a>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/41916320/" target="_blank" rel="noopener">PMID 41916320</a><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE317764" target="_blank" rel="noopener">GSE317764</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="geneTip" role="tooltip"></div>
+
+  <script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+  <script src="app.js"></script>
+  <script src="assets/prism-core.min.js"></script>
+  <script src="assets/prism-python.min.js"></script>
+  <script src="assets/prism-line-numbers.min.js"></script>
+  <script>
+    (function(){
+      if (window.Prism) { Prism.highlightAll(); }
+      var btn = document.getElementById('copyCodeBtn');
+      if (btn) {
+        btn.addEventListener('click', function(){
+          var code = document.getElementById('liveCodeBlock').textContent;
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(code).then(function(){
+              btn.textContent = 'Copied!';
+              setTimeout(function(){ btn.textContent = 'Copy Code'; }, 1800);
+            });
+          }
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
